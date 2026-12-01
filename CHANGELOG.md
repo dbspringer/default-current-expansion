@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.7.2] - 2026-12-01
+
+### Changed
+- Interface bumped to 120107 for WoW 12.1.7 compatibility
+
 ## [1.7.1] - 2026-10-14
 
 ### Changed
